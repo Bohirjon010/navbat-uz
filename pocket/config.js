@@ -1,0 +1,1 @@
+window.POCKETBASE_URL = "";

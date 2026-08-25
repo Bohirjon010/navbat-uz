@@ -1,0 +1,4 @@
+# PocketBase uses SQLite write-ahead logs while the server is running.
+# They are transient runtime files, not application source or migrations.
+pocket/pb_data/*.db-shm
+pocket/pb_data/*.db-wal
